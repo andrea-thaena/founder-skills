@@ -81,6 +81,8 @@ Andrea wants all four channels available; she picks which per engagement. Draft 
 
 Every one of these is a **draft**. Andrea reviews and sends. Never post to Slack or send email on her behalf.
 
+**CC JoJo (`jojo@thaena.com`) on every email to a host or show**, and JoJo handles host replies (logs them in the tracker the same day and drafts the response). Andrea, 2026-10-20.
+
 ## Step 7 — Stage the reminders
 
 Fold these into the calendar events from Step 5 rather than as loose to-dos, so they actually surface:
